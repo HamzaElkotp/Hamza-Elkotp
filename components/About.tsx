@@ -55,13 +55,13 @@ const About = () => {
           >
             {/* Profile Image */}
             <div className="relative">
-              <div className="w-[25rem] h-[25rem] mx-auto relative">
+              <div className="sm:w-[25rem] sm:h-[25rem] w-[17rem] h-[17rem] mx-auto relative">
                 <div className="absolute inset-0 bg-gradient-to-br from-primary-400 to-purple-500 rounded-full blur-xl opacity-30"></div>
                 <div className="relative w-full h-full bg-gradient-to-br from-primary-500 to-purple-600 rounded-full flex items-center justify-center">
                   <img
                     src="/profile.jpg"
                     alt="Hamza Elkotp"
-                    className="w-[22.5rem] h-[22.5rem] rounded-full object-cover shadow-lg"
+                    className="sm:w-[22rem] sm:h-[22rem] w-[16rem] h-[16rem] rounded-full object-cover shadow-lg"
                   />
                 </div>
               </div>
