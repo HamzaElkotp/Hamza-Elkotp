@@ -16,11 +16,20 @@ export const metadata: Metadata = {
     url: 'https://hamza-elkotp.vercel.app',
     siteName: 'Hamza Elkotp Portfolio',
     type: 'website',
+    images: [
+      {
+        url: '/profileBanner.jpg',
+        width: 600,
+        height: 600,
+        alt: 'Hamza Elkotp Profile Photo',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Hamza Elkotp - Full Stack Developer',
     description: 'Full Stack Developer specializing in React, Next.js, Node.js, and modern web technologies.',
+    images: ['/profileBanner.jpg'],
   },
   robots: {
     index: true,
