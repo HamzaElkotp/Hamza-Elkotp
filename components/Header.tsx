@@ -69,7 +69,7 @@ const Header = () => {
             whileHover={{ scale: 1.05 }}
             className="text-2xl font-bold gradient-text"
           >
-            HE
+            HA
           </motion.div>
 
           {/* Desktop Navigation */}
