@@ -198,7 +198,7 @@ const Experience = () => {
             <span className="gradient-text">Education</span>
           </h3>
           
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
             <div className="card p-6">
               <h4 className="text-xl font-bold text-primary-600 dark:text-primary-400 mb-2">
                 Bachelor's in Computer Science

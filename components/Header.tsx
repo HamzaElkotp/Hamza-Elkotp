@@ -36,16 +36,16 @@ const Header = () => {
   useEffect(() => {
     if (!mounted) return
     
-    console.log('Theme effect triggered - isDark:', isDark, 'mounted:', mounted)
+    // console.log('Theme effect triggered - isDark:', isDark, 'mounted:', mounted)
     
     if (isDark) {
       document.documentElement.classList.add('dark')
       localStorage.setItem('theme', 'dark')
-      console.log('Applied dark theme')
+      // console.log('Applied dark theme')
     } else {
       document.documentElement.classList.remove('dark')
       localStorage.setItem('theme', 'light')
-      console.log('Applied light theme')
+      // console.log('Applied light theme')
     }
   }, [isDark, mounted])
 
@@ -131,7 +131,7 @@ const Header = () => {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="md:hidden bg-white dark:bg-dark-900 border-t border-gray-200 dark:border-dark-700"
+            className="md:hidden bg-white dark:bg-dark-900 border-t border-gray-200 dark:border-dark-700 max-w-full overflow-hidden"
           >
             <div className="px-2 pt-2 pb-3 space-y-1">
               {navItems.map((item) => (

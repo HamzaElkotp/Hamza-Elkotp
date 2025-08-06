@@ -106,8 +106,8 @@ const Contact = () => {
   }
 
   return (
-    <section id="contact" className="py-20 bg-gray-50 dark:bg-dark-800 overflow-x-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="contact" className="py-20 bg-gray-50 dark:bg-dark-800 w-full overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <motion.div
           initial="hidden"
           whileInView="visible"
@@ -123,7 +123,7 @@ const Contact = () => {
           </motion.p>
         </motion.div>
 
-        <div className="grid lg:grid-cols-2 gap-12">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
           {/* Contact Information */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
@@ -152,22 +152,22 @@ const Contact = () => {
                   transition={{ duration: 0.5, delay: index * 0.1 }}
                   className="flex items-center gap-4 p-4 card hover:shadow-lg transition-all duration-200 group"
                 >
-                  <div className="p-3 bg-primary-100 dark:bg-primary-900 rounded-lg group-hover:bg-primary-200 dark:group-hover:bg-primary-800 transition-colors duration-200">
+                  <div className="p-3 bg-primary-100 dark:bg-primary-900 rounded-lg group-hover:bg-primary-200 dark:group-hover:bg-primary-800 transition-colors duration-200 flex-shrink-0">
                     <info.icon size={24} className="text-primary-600 dark:text-primary-400" />
                   </div>
-                  <div>
+                  <div className="min-w-0 flex-1">
                     <h4 className="font-semibold text-dark-900 dark:text-white">{info.title}</h4>
-                    <p className="text-dark-600 dark:text-dark-400">{info.value}</p>
+                    <p className="text-dark-600 dark:text-dark-400 truncate">{info.value}</p>
                   </div>
                 </motion.a>
               ))}
             </div>
+          </motion.div>
 
             {/* Social Links */}
-          </motion.div>
           <div>
               <h4 className="text-xl font-semibold mb-4">Follow Me</h4>
-              <div className="flex gap-4">
+              <div className="flex flex-wrap gap-3">
                 {socialLinks.map((social, index) => (
                   <motion.a
                     key={social.name}
@@ -178,7 +178,7 @@ const Contact = () => {
                     whileInView={{ opacity: 1, scale: 1 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.3, delay: index * 0.1 }}
-                    className={`p-3 bg-white dark:bg-dark-700 rounded-lg shadow-md hover:shadow-lg transition-all duration-200 ${social.color} text-dark-600 dark:text-dark-400`}
+                    className={`p-3 bg-white dark:bg-dark-700 rounded-lg shadow-md hover:shadow-lg transition-all duration-200 ${social.color} text-dark-600 dark:text-dark-400 flex-shrink-0`}
                   >
                     <social.icon size={24} />
                   </motion.a>

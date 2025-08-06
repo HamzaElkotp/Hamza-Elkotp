@@ -27,26 +27,26 @@ const Footer = () => {
   ]
 
   return (
-    <footer className="bg-gray-900 dark:bg-black text-white relative">
+    <footer className="bg-gray-900 dark:bg-black text-white relative w-full overflow-hidden">
       {/* Background Pattern */}
-      <div className={`{"absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\"60\" height=\"60\" viewBox=\"0 0 60 60\" xmlns=\"http://www.w3.org/2000/svg\"%3E%3Cg fill=\"none\" fill-rule=\"evenodd\"%3E%3Cg fill=\"%23ffffff\" fill-opacity=\"0.02\"%3E%3Ccircle cx=\"30\" cy=\"30\" r=\"2\"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-50"}`}></div>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg%20width%3D%2260%22%20height%3D%2260%22%20viewBox%3D%220%200%2060%2060%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cg%20fill%3D%22none%22%20fill-rule%3D%22evenodd%22%3E%3Cg%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.02%22%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2230%22%20r%3D%222%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-50"></div>
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
         <div className="py-16">
-          <div className="grid md:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
             {/* Brand */}
-            <div className="md:col-span-2">
+            <div className="md:col-span-2 lg:col-span-2">
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5 }}
               >
-                <h3 className="text-2xl font-bold gradient-text mb-4">Hamza Elkotb</h3>
+                <h3 className="text-2xl font-bold gradient-text mb-4">Hamza Elkotp</h3>
                 <p className="text-gray-400 mb-6 leading-relaxed">
                   Full Stack Developer passionate about creating exceptional digital experiences.
                   Let's build something amazing together!
                 </p>
-                <div className="flex space-x-4">
+                <div className="flex flex-wrap gap-3">
                   {socialLinks.map((social, index) => (
                     <motion.a
                       key={social.label}
@@ -58,7 +58,7 @@ const Footer = () => {
                       whileInView={{ opacity: 1, scale: 1 }}
                       viewport={{ once: true }}
                       transition={{ duration: 0.3, delay: index * 0.1 }}
-                      className="p-2 bg-white/10 rounded-lg hover:bg-white/20 transition-colors duration-200"
+                      className="p-2 bg-white/10 rounded-lg hover:bg-white/20 transition-colors duration-200 flex-shrink-0"
                     >
                       <social.icon size={20} />
                     </motion.a>
@@ -124,9 +124,9 @@ const Footer = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5 }}
-              className="flex items-center space-x-2 text-gray-400"
+              className="flex flex-col sm:flex-row items-center space-y-2 sm:space-y-0 sm:space-x-2 text-gray-400 text-center sm:text-left"
             >
-              <span>© {currentYear} Hamza Elkotb. All rights reserved.</span>
+              <span>© {currentYear} Hamza Elkotp. All rights reserved.</span>
               <span className="flex items-center">
                 Made with <Heart size={16} className="mx-1 text-red-500 animate-pulse" /> in Egypt
               </span>
@@ -138,7 +138,7 @@ const Footer = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.5 }}
               onClick={scrollToTop}
-              className="p-3 bg-indigo-600 hover:bg-indigo-700 rounded-lg transition-colors duration-200 group"
+              className="p-3 bg-indigo-600 hover:bg-indigo-700 rounded-lg transition-colors duration-200 group flex-shrink-0"
               aria-label="Scroll to top"
             >
               <ArrowUp size={20} className="group-hover:animate-bounce" />

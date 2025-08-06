@@ -27,8 +27,8 @@ const About = () => {
   }
 
   return (
-    <section id="about" className="py-20 bg-gray-50 dark:bg-dark-800">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="about" className="py-20 bg-gray-50 dark:bg-dark-800 w-full overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <motion.div
           initial="hidden"
           whileInView="visible"
@@ -51,17 +51,17 @@ const About = () => {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="space-y-6"
+            className="space-y-8"
           >
             {/* Profile Image */}
             <div className="relative">
-              <div className="sm:w-[25rem] sm:h-[25rem] w-[17rem] h-[17rem] mx-auto relative">
+              <div className="w-[13rem] h-[13rem] sm:w-[19rem] sm:h-[19rem] md:w-[20rem] md:h-[20rem] lg:w-[25rem] lg:h-[25rem] mx-auto relative">
                 <div className="absolute inset-0 bg-gradient-to-br from-primary-400 to-purple-500 rounded-full blur-xl opacity-30"></div>
                 <div className="relative w-full h-full bg-gradient-to-br from-primary-500 to-purple-600 rounded-full flex items-center justify-center">
                   <img
                     src="/profile.jpg"
-                    alt="Hamza Elkob"
-                    className="sm:w-[22rem] sm:h-[22rem] w-[16rem] h-[16rem] rounded-full object-cover shadow-lg"
+                    alt="Hamza Elkotp"
+                    className="w-[12.5rem] h-[12.5rem] sm:w-[18rem] sm:h-[18rem] md:w-[19rem] md:h-[19rem] lg:w-[24rem] lg:h-[24rem] rounded-full object-cover shadow-lg"
                   />
                 </div>
               </div>
@@ -80,10 +80,10 @@ const About = () => {
                     transition={{ duration: 0.5, delay: index * 0.1 }}
                     className="flex items-center gap-3"
                   >
-                    <info.icon size={20} className="text-primary-600 dark:text-primary-400" />
-                    <div>
+                    <info.icon size={20} className="text-primary-600 dark:text-primary-400 flex-shrink-0" />
+                    <div className="min-w-0 flex-1">
                       <p className="text-sm text-dark-500 dark:text-dark-400">{info.label}</p>
-                      <p className="font-medium">{info.value}</p>
+                      <p className="font-medium truncate">{info.value}</p>
                     </div>
                   </motion.div>
                 ))}

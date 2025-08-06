@@ -34,7 +34,7 @@ export default function Home() {
   }
 
   return (
-    <main className="min-h-screen bg-white dark:bg-dark-900">
+    <main className="min-h-screen bg-white dark:bg-dark-900 overflow-x-hidden w-full">
       <Header />
       <Hero />
       <About />
