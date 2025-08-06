@@ -41,7 +41,7 @@ const Footer = () => {
                 viewport={{ once: true }}
                 transition={{ duration: 0.5 }}
               >
-                <h3 className="text-2xl font-bold gradient-text mb-4">Hamza Elkotp</h3>
+                <h3 className="text-2xl font-bold gradient-text mb-4">Hamza Elkotb</h3>
                 <p className="text-gray-400 mb-6 leading-relaxed">
                   Full Stack Developer passionate about creating exceptional digital experiences.
                   Let's build something amazing together!
@@ -126,7 +126,7 @@ const Footer = () => {
               transition={{ duration: 0.5 }}
               className="flex items-center space-x-2 text-gray-400"
             >
-              <span>© {currentYear} Hamza Elkotp. All rights reserved.</span>
+              <span>© {currentYear} Hamza Elkotb. All rights reserved.</span>
               <span className="flex items-center">
                 Made with <Heart size={16} className="mx-1 text-red-500 animate-pulse" /> in Egypt
               </span>

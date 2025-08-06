@@ -2,7 +2,8 @@
 
 import { useState } from 'react'
 import { motion } from 'framer-motion'
-import { Mail, Phone, Github, Linkedin, MessageSquare, Facebook } from 'lucide-react'
+import { Mail, Phone, Github, Linkedin, Facebook } from 'lucide-react';
+import { IoLogoWhatsapp } from "react-icons/io5";
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -82,7 +83,7 @@ const Contact = () => {
       color: 'hover:bg-blue-400'
     },
     {
-      icon: MessageSquare,
+      icon: IoLogoWhatsapp,
       name: 'WhatsApp',
       url: 'https://wa.me/+201151342940',
       color: 'hover:bg-green-500'

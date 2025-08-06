@@ -156,8 +156,8 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## 📞 Contact
 
-- **Email**: hmzt25235@gmail.com- **LinkedIn**: [Hamza Elkotp](https://linkedin.com/in/hamza-elkotp)
-- **GitHub**: [@hamza-elkotp](https://github.com/hamzaelkotp)
+- **Email**: hmzt25235@gmail.com- **LinkedIn**: [Hamza Elkotb](https://linkedin.com/in/hamza-elkotp)
+- **GitHub**: [@hamza-elkotb](https://github.com/hamzaelkotp)
 
 ## 🙏 Acknowledgments
 
@@ -169,4 +169,4 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ---
 
-Made with ❤️ by Hamza Elkotp 
+Made with ❤️ by Hamza Elkotb

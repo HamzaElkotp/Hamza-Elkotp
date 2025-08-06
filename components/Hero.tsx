@@ -38,7 +38,7 @@ const Hero = () => {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-5xl md:text-7xl font-bold mb-6"
           >
-            <span className="gradient-text">Hamza Elkotp</span>
+            <span className="gradient-text">Hamza Elkotb</span>
           </motion.h1>
 
           {/* Title */}

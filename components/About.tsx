@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { User, MapPin, Calendar, Mail, Phone } from 'lucide-react'
+import { MapPin, Calendar, Mail, Phone } from 'lucide-react'
 
 const About = () => {
   const personalInfo = [
@@ -60,7 +60,7 @@ const About = () => {
                 <div className="relative w-full h-full bg-gradient-to-br from-primary-500 to-purple-600 rounded-full flex items-center justify-center">
                   <img
                     src="/profile.jpg"
-                    alt="Hamza Elkotp"
+                    alt="Hamza Elkob"
                     className="sm:w-[22rem] sm:h-[22rem] w-[16rem] h-[16rem] rounded-full object-cover shadow-lg"
                   />
                 </div>
